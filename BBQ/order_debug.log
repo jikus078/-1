@@ -1,0 +1,395 @@
+[2025-10-25 12:53:44] === NEW REQUEST ===
+[2025-10-25 12:53:44] Method: POST
+[2025-10-25 12:53:44] Session userid: 3
+[2025-10-25 12:53:44] PASS Step 1: Session OK
+[2025-10-25 12:53:44] PASS Step 2: POST method OK
+[2025-10-25 12:53:44] Raw JSON received: {"items":[{"id":4,"name":"BBQ Compression","price":450,"img":"img/cs.png","quantity":1},{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1650}
+[2025-10-25 12:53:44] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => BBQ Compression
+                    [price] => 450
+                    [img] => img/cs.png
+                    [quantity] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1650
+)
+
+[2025-10-25 12:53:44] PASS Step 3: JSON parsed OK
+[2025-10-25 12:53:44] PASS Step 4: Data structure OK
+[2025-10-25 12:53:44] PASS Step 5: Data values OK (items: 2, total: 1650, user: 3)
+[2025-10-25 12:53:44] PASS Step 6: Database.php included
+[2025-10-25 12:53:44] PASS Step 7: Database connected
+[2025-10-25 12:53:44] FAIL Step 8: Order.php not found
+[2025-10-25 12:53:53] === NEW REQUEST ===
+[2025-10-25 12:53:53] Method: POST
+[2025-10-25 12:53:53] Session userid: 3
+[2025-10-25 12:53:53] PASS Step 1: Session OK
+[2025-10-25 12:53:53] PASS Step 2: POST method OK
+[2025-10-25 12:53:53] Raw JSON received: {"items":[{"id":4,"name":"BBQ Compression","price":450,"img":"img/cs.png","quantity":1},{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1650}
+[2025-10-25 12:53:53] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => BBQ Compression
+                    [price] => 450
+                    [img] => img/cs.png
+                    [quantity] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1650
+)
+
+[2025-10-25 12:53:53] PASS Step 3: JSON parsed OK
+[2025-10-25 12:53:53] PASS Step 4: Data structure OK
+[2025-10-25 12:53:53] PASS Step 5: Data values OK (items: 2, total: 1650, user: 3)
+[2025-10-25 12:53:53] PASS Step 6: Database.php included
+[2025-10-25 12:53:53] PASS Step 7: Database connected
+[2025-10-25 12:53:53] FAIL Step 8: Order.php not found
+[2025-10-25 12:58:13] === NEW REQUEST ===
+[2025-10-25 12:58:13] Method: POST
+[2025-10-25 12:58:13] Session userid: 3
+[2025-10-25 12:58:13] PASS Step 1: Session OK
+[2025-10-25 12:58:13] PASS Step 2: POST method OK
+[2025-10-25 12:58:13] Raw JSON received: {"items":[{"id":4,"name":"BBQ Compression","price":450,"img":"img/cs.png","quantity":1},{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1650}
+[2025-10-25 12:58:13] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [name] => BBQ Compression
+                    [price] => 450
+                    [img] => img/cs.png
+                    [quantity] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1650
+)
+
+[2025-10-25 12:58:13] PASS Step 3: JSON parsed OK
+[2025-10-25 12:58:13] PASS Step 4: Data structure OK
+[2025-10-25 12:58:13] PASS Step 5: Data values OK (items: 2, total: 1650, user: 3)
+[2025-10-25 12:58:13] PASS Step 6: Database.php included
+[2025-10-25 12:58:13] PASS Step 7: Database connected
+[2025-10-25 12:58:13] PASS Step 8: Order.php included
+[2025-10-25 12:58:13] PASS Step 9: Order object created
+[2025-10-25 12:58:13] Attempting to create order...
+[2025-10-25 12:58:13] SUCCESS! Order ID: 1
+[2025-10-25 12:58:13] === END REQUEST ===
+
+[2025-10-25 13:26:45] === NEW REQUEST ===
+[2025-10-25 13:26:45] Method: POST
+[2025-10-25 13:26:45] Session userid: 3
+[2025-10-25 13:26:45] PASS Step 1: Session OK
+[2025-10-25 13:26:45] PASS Step 2: POST method OK
+[2025-10-25 13:26:45] Raw JSON received: {"items":[{"id":1,"name":"BBQ T-shirt","price":500,"img":"img/BTS.png","quantity":1},{"id":2,"name":"BBQ Hoodie","price":800,"img":"img/hoodie.png","quantity":1}],"total":1300}
+[2025-10-25 13:26:45] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [name] => BBQ T-shirt
+                    [price] => 500
+                    [img] => img/BTS.png
+                    [quantity] => 1
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [name] => BBQ Hoodie
+                    [price] => 800
+                    [img] => img/hoodie.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1300
+)
+
+[2025-10-25 13:26:45] PASS Step 3: JSON parsed OK
+[2025-10-25 13:26:45] PASS Step 4: Data structure OK
+[2025-10-25 13:26:45] PASS Step 5: Data values OK (items: 2, total: 1300, user: 3)
+[2025-10-25 13:26:45] PASS Step 6: Database.php included
+[2025-10-25 13:26:45] PASS Step 7: Database connected
+[2025-10-25 13:26:45] PASS Step 8: Order.php included
+[2025-10-25 13:26:45] PASS Step 9: Order object created
+[2025-10-25 13:26:45] Attempting to create order...
+[2025-10-25 13:26:45] SUCCESS! Order ID: 2
+[2025-10-25 13:26:45] === END REQUEST ===
+
+[2025-10-25 13:55:00] === NEW REQUEST ===
+[2025-10-25 13:55:00] Method: POST
+[2025-10-25 13:55:00] Session userid: 3
+[2025-10-25 13:55:00] PASS Step 1: Session OK
+[2025-10-25 13:55:00] PASS Step 2: POST method OK
+[2025-10-25 13:55:00] Raw JSON received: {"items":[{"id":2,"name":"BBQ Hoodie","price":800,"img":"img/hoodie.png","quantity":2},{"id":1,"name":"BBQ T-shirt","price":500,"img":"img/BTS.png","quantity":2},{"id":3,"name":"BBQ Sweatpants","price":600,"img":"img/sp2.png","quantity":1}],"total":3200}
+[2025-10-25 13:55:00] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [name] => BBQ Hoodie
+                    [price] => 800
+                    [img] => img/hoodie.png
+                    [quantity] => 2
+                )
+
+            [1] => Array
+                (
+                    [id] => 1
+                    [name] => BBQ T-shirt
+                    [price] => 500
+                    [img] => img/BTS.png
+                    [quantity] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [name] => BBQ Sweatpants
+                    [price] => 600
+                    [img] => img/sp2.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 3200
+)
+
+[2025-10-25 13:55:00] PASS Step 3: JSON parsed OK
+[2025-10-25 13:55:00] PASS Step 4: Data structure OK
+[2025-10-25 13:55:00] PASS Step 5: Data values OK (items: 3, total: 3200, user: 3)
+[2025-10-25 13:55:00] PASS Step 6: Database.php included
+[2025-10-25 13:55:00] PASS Step 7: Database connected
+[2025-10-25 13:55:00] PASS Step 8: Order.php included
+[2025-10-25 13:55:00] PASS Step 9: Order object created
+[2025-10-25 13:55:00] Attempting to create order...
+[2025-10-25 13:55:00] SUCCESS! Order ID: 3
+[2025-10-25 13:55:00] === END REQUEST ===
+
+[2025-10-25 13:57:48] === NEW REQUEST ===
+[2025-10-25 13:57:48] Method: POST
+[2025-10-25 13:57:48] Session userid: 4
+[2025-10-25 13:57:48] PASS Step 1: Session OK
+[2025-10-25 13:57:48] PASS Step 2: POST method OK
+[2025-10-25 13:57:48] Raw JSON received: {"items":[{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":2},{"id":4,"name":"BBQ Compression","price":450,"img":"img/cs.png","quantity":2},{"id":3,"name":"BBQ Sweatpants","price":600,"img":"img/sp2.png","quantity":2},{"id":2,"name":"BBQ Hoodie","price":800,"img":"img/hoodie.png","quantity":2},{"id":1,"name":"BBQ T-shirt","price":500,"img":"img/BTS.png","quantity":3}],"total":7600}
+[2025-10-25 13:57:48] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 2
+                )
+
+            [1] => Array
+                (
+                    [id] => 4
+                    [name] => BBQ Compression
+                    [price] => 450
+                    [img] => img/cs.png
+                    [quantity] => 2
+                )
+
+            [2] => Array
+                (
+                    [id] => 3
+                    [name] => BBQ Sweatpants
+                    [price] => 600
+                    [img] => img/sp2.png
+                    [quantity] => 2
+                )
+
+            [3] => Array
+                (
+                    [id] => 2
+                    [name] => BBQ Hoodie
+                    [price] => 800
+                    [img] => img/hoodie.png
+                    [quantity] => 2
+                )
+
+            [4] => Array
+                (
+                    [id] => 1
+                    [name] => BBQ T-shirt
+                    [price] => 500
+                    [img] => img/BTS.png
+                    [quantity] => 3
+                )
+
+        )
+
+    [total] => 7600
+)
+
+[2025-10-25 13:57:48] PASS Step 3: JSON parsed OK
+[2025-10-25 13:57:48] PASS Step 4: Data structure OK
+[2025-10-25 13:57:48] PASS Step 5: Data values OK (items: 5, total: 7600, user: 4)
+[2025-10-25 13:57:48] PASS Step 6: Database.php included
+[2025-10-25 13:57:48] PASS Step 7: Database connected
+[2025-10-25 13:57:48] PASS Step 8: Order.php included
+[2025-10-25 13:57:48] PASS Step 9: Order object created
+[2025-10-25 13:57:48] Attempting to create order...
+[2025-10-25 13:57:48] SUCCESS! Order ID: 4
+[2025-10-25 13:57:48] === END REQUEST ===
+
+[2025-10-25 13:58:39] === NEW REQUEST ===
+[2025-10-25 13:58:39] Method: POST
+[2025-10-25 13:58:39] Session userid: 3
+[2025-10-25 13:58:39] PASS Step 1: Session OK
+[2025-10-25 13:58:39] PASS Step 2: POST method OK
+[2025-10-25 13:58:39] Raw JSON received: {"items":[{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1200}
+[2025-10-25 13:58:39] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1200
+)
+
+[2025-10-25 13:58:39] PASS Step 3: JSON parsed OK
+[2025-10-25 13:58:39] PASS Step 4: Data structure OK
+[2025-10-25 13:58:39] PASS Step 5: Data values OK (items: 1, total: 1200, user: 3)
+[2025-10-25 13:58:39] PASS Step 6: Database.php included
+[2025-10-25 13:58:39] PASS Step 7: Database connected
+[2025-10-25 13:58:39] PASS Step 8: Order.php included
+[2025-10-25 13:58:39] PASS Step 9: Order object created
+[2025-10-25 13:58:39] Attempting to create order...
+[2025-10-25 13:58:39] SUCCESS! Order ID: 5
+[2025-10-25 13:58:39] === END REQUEST ===
+
+[2025-10-25 14:00:01] === NEW REQUEST ===
+[2025-10-25 14:00:01] Method: POST
+[2025-10-25 14:00:01] Session userid: 3
+[2025-10-25 14:00:01] PASS Step 1: Session OK
+[2025-10-25 14:00:01] PASS Step 2: POST method OK
+[2025-10-25 14:00:01] Raw JSON received: {"items":[{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1200}
+[2025-10-25 14:00:01] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1200
+)
+
+[2025-10-25 14:00:01] PASS Step 3: JSON parsed OK
+[2025-10-25 14:00:01] PASS Step 4: Data structure OK
+[2025-10-25 14:00:01] PASS Step 5: Data values OK (items: 1, total: 1200, user: 3)
+[2025-10-25 14:00:01] PASS Step 6: Database.php included
+[2025-10-25 14:00:01] PASS Step 7: Database connected
+[2025-10-25 14:00:01] PASS Step 8: Order.php included
+[2025-10-25 14:00:01] PASS Step 9: Order object created
+[2025-10-25 14:00:01] Attempting to create order...
+[2025-10-25 14:00:01] SUCCESS! Order ID: 6
+[2025-10-25 14:00:01] === END REQUEST ===
+
+[2025-10-25 14:01:49] === NEW REQUEST ===
+[2025-10-25 14:01:49] Method: POST
+[2025-10-25 14:01:49] Session userid: 3
+[2025-10-25 14:01:49] PASS Step 1: Session OK
+[2025-10-25 14:01:49] PASS Step 2: POST method OK
+[2025-10-25 14:01:49] Raw JSON received: {"items":[{"id":5,"name":"BBQ Whey","price":1200,"img":"img/whry.png","quantity":1}],"total":1200}
+[2025-10-25 14:01:49] Parsed data: Array
+(
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [name] => BBQ Whey
+                    [price] => 1200
+                    [img] => img/whry.png
+                    [quantity] => 1
+                )
+
+        )
+
+    [total] => 1200
+)
+
+[2025-10-25 14:01:49] PASS Step 3: JSON parsed OK
+[2025-10-25 14:01:49] PASS Step 4: Data structure OK
+[2025-10-25 14:01:49] PASS Step 5: Data values OK (items: 1, total: 1200, user: 3)
+[2025-10-25 14:01:49] PASS Step 6: Database.php included
+[2025-10-25 14:01:49] PASS Step 7: Database connected
+[2025-10-25 14:01:49] PASS Step 8: Order.php included
+[2025-10-25 14:01:49] PASS Step 9: Order object created
+[2025-10-25 14:01:49] Attempting to create order...
+[2025-10-25 14:01:49] SUCCESS! Order ID: 7
+[2025-10-25 14:01:49] === END REQUEST ===
+
